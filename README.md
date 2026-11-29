@@ -64,13 +64,14 @@ Also: Liquibase · Drizzle · Vitest
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**dewtally**](https://github.com/newways-dev/dewtally) | Invoice and e-Rechnung (XRechnung, ZUGFeRD) processing with controlled AI: validation, supplier checks, roles, multi-tenant, fraud controls | Java 25, Spring Boot 4, PostgreSQL, RabbitMQ, Keycloak, Next.js, Terraform |
+| [**dewstream**](https://github.com/newways-dev/dewstream) · [demo](https://dewstream.katelagutin.com) | Live streaming platform with real-time chat, paid sponsorships and two-factor authentication. Built on a course, then upgraded, hardened and deployed | Next.js, NestJS, GraphQL, Prisma, PostgreSQL, Redis, LiveKit, Stripe |
 | [**autodew**](https://github.com/newways-dev/autodew) · [demo](https://autodew.vercel.app) | Visual workflow builder for AI-driven browser automation, with run history, cron scheduling and change detection | Next.js, React Flow, Trigger.dev, Drizzle, Postgres |
 | [**codeby-team-platform**](https://github.com/newways-dev/codeby-team-platform) | Frontend for a gamified infosec training platform, built from a client's Figma design | Next.js, TypeScript, Redux Toolkit, Sass |
 | [**dewline**](https://github.com/newways-dev/dewline) | AI driving coach for sim racing beginners (in progress) | NestJS, Next.js, RabbitMQ, PostgreSQL |
 
 ## Now
 
-- **dewtally:** preparing the first Azure deployment
+- **dewtally:** application complete, Azure infrastructure ready in Terraform
 - **dewline:** early stage, reading telemetry from Assetto Corsa, lap analysis next
 
 ## Reading
